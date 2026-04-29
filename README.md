@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+![](https://raw.githubusercontent.com/Haustle-v/Haustle-v/refs/heads/output/github-contribution-grid-snake.svg)
+
 <!--
 **Haustle-v/Haustle-v** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
